@@ -1,0 +1,13 @@
+Ticker,FiscalYear,SourceFile,IssueType,Detail
+AAPL,2022,Apple 10-K 2022.html,TagFallback,RevenueTagUsed uses us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (fallback from primary us-gaap:Revenues)
+AAPL,2023,Apple 10-K 2023.html,TagFallback,RevenueTagUsed uses us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (fallback from primary us-gaap:Revenues)
+AAPL,2024,Apple 10-K 2024.html,TagFallback,RevenueTagUsed uses us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (fallback from primary us-gaap:Revenues)
+MSFT,2022,microsoft 10-K 2022.html,Ratio-NetMargin,Net margin 100.01% looks unusual
+MSFT,2022,microsoft 10-K 2022.html,Ratio-CFOMargin,CFO margin 122.42% looks unusual
+MSFT,2022,microsoft 10-K 2022.html,TagFallback,RevenueTagUsed uses us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (fallback from primary us-gaap:Revenues)
+MSFT,2023,microsoft 10-K 2023.html,Ratio-NetMargin,Net margin 111.84% looks unusual
+MSFT,2023,microsoft 10-K 2023.html,Ratio-CFOMargin,CFO margin 135.37% looks unusual
+MSFT,2023,microsoft 10-K 2023.html,TagFallback,RevenueTagUsed uses us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (fallback from primary us-gaap:Revenues)
+MSFT,2024,microsoft 10-K 2024.html,Ratio-NetMargin,Net margin 136.07% looks unusual
+MSFT,2024,microsoft 10-K 2024.html,Ratio-CFOMargin,CFO margin 183.02% looks unusual
+MSFT,2024,microsoft 10-K 2024.html,TagFallback,RevenueTagUsed uses us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (fallback from primary us-gaap:Revenues)

@@ -1,0 +1,110 @@
+[
+  {
+    "Company":"Apple Inc.",
+    "Ticker":"AAPL",
+    "FiscalYear":2022,
+    "FiscalPeriodEnd":"2022-09-24T00:00:00.000",
+    "SourceFile":"Apple 10-K 2022.html",
+    "RevenueTagUsed":"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  },
+  {
+    "Company":"Apple Inc.",
+    "Ticker":"AAPL",
+    "FiscalYear":2023,
+    "FiscalPeriodEnd":"2023-09-30T00:00:00.000",
+    "SourceFile":"Apple 10-K 2023.html",
+    "RevenueTagUsed":"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  },
+  {
+    "Company":"Apple Inc.",
+    "Ticker":"AAPL",
+    "FiscalYear":2024,
+    "FiscalPeriodEnd":"2024-09-28T00:00:00.000",
+    "SourceFile":"Apple 10-K 2024.html",
+    "RevenueTagUsed":"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  },
+  {
+    "Company":"MICROSOFT CORPORATION",
+    "Ticker":"MSFT",
+    "FiscalYear":2022,
+    "FiscalPeriodEnd":"2022-06-30T00:00:00.000",
+    "SourceFile":"microsoft 10-K 2022.html",
+    "RevenueTagUsed":"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  },
+  {
+    "Company":"MICROSOFT CORPORATION",
+    "Ticker":"MSFT",
+    "FiscalYear":2023,
+    "FiscalPeriodEnd":"2023-06-30T00:00:00.000",
+    "SourceFile":"microsoft 10-K 2023.html",
+    "RevenueTagUsed":"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  },
+  {
+    "Company":"MICROSOFT CORPORATION",
+    "Ticker":"MSFT",
+    "FiscalYear":2024,
+    "FiscalPeriodEnd":"2024-06-30T00:00:00.000",
+    "SourceFile":"microsoft 10-K 2024.html",
+    "RevenueTagUsed":"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  },
+  {
+    "Company":"Tesla, Inc.",
+    "Ticker":"TSLA",
+    "FiscalYear":2022,
+    "FiscalPeriodEnd":"2022-12-31T00:00:00.000",
+    "SourceFile":"Tesla 10-K 2022.html",
+    "RevenueTagUsed":"us-gaap:Revenues",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  },
+  {
+    "Company":"Tesla, Inc.",
+    "Ticker":"TSLA",
+    "FiscalYear":2023,
+    "FiscalPeriodEnd":"2023-12-31T00:00:00.000",
+    "SourceFile":"Tesla 10-K 2023.html",
+    "RevenueTagUsed":"us-gaap:Revenues",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  },
+  {
+    "Company":"Tesla, Inc.",
+    "Ticker":"TSLA",
+    "FiscalYear":2024,
+    "FiscalPeriodEnd":"2024-12-31T00:00:00.000",
+    "SourceFile":"Tesla 10-K 2024.html",
+    "RevenueTagUsed":"us-gaap:Revenues",
+    "NetIncomeTagUsed":"us-gaap:NetIncomeLoss",
+    "CFOTagUsed":"us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "AssetsTagUsed":"us-gaap:Assets",
+    "LiabilitiesTagUsed":"us-gaap:Liabilities"
+  }
+]

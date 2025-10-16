@@ -1,0 +1,14 @@
+@"
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.streamlit/
+.chainlit/
+"@ | Out-File -Encoding utf8 .gitignore
